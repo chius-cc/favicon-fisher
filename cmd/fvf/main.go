@@ -10,8 +10,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/chius-me/favicon-fisher/internal/fetcher"
-	"github.com/chius-me/favicon-fisher/internal/security"
+	"github.com/chius-n/favicon-fisher/internal/fetcher"
+	"github.com/chius-n/favicon-fisher/internal/security"
 	"github.com/pterm/pterm"
 	"github.com/spf13/cobra"
 )

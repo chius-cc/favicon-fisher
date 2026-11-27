@@ -60,7 +60,7 @@ base64 -i "$HOME/Downloads/DeveloperID.p12" | pbcopy
 | 字段 | 设置 |
 | --- | --- |
 | Token name | `favicon-fisher-tap-release` |
-| Resource owner | `chius-me` |
+| Resource owner | `chius-n` |
 | Expiration | 例如 90 天；到期前替换 Secret |
 | Repository access | **Only select repositories**，只选 `homebrew-tap` |
 | Repository permissions → Contents | **Read and write** |
@@ -73,7 +73,7 @@ base64 -i "$HOME/Downloads/DeveloperID.p12" | pbcopy
 
 ## 5. 保存到源仓库，再启用
 
-打开 [favicon-fisher 的 Actions Secrets](https://github.com/chius-me/favicon-fisher/settings/secrets/actions)，选择 **New repository secret**，逐项创建以下七个名称：
+打开 [favicon-fisher 的 Actions Secrets](https://github.com/chius-n/favicon-fisher/settings/secrets/actions)，选择 **New repository secret**，逐项创建以下七个名称：
 
 | 名称 | 内容 |
 | --- | --- |
@@ -85,7 +85,7 @@ base64 -i "$HOME/Downloads/DeveloperID.p12" | pbcopy
 | `APPLE_TEAM_ID` | 会员的 Team ID |
 | `HOMEBREW_TAP_TOKEN` | 上一步的 fine-grained token |
 
-启用 Apple 公证时保存前六项即可，本地更新 tap 不需要第七项。准备好 Apple 凭据后，打开同一设置中的 [Variables](https://github.com/chius-me/favicon-fisher/settings/variables/actions)，添加 Repository variable：
+启用 Apple 公证时保存前六项即可，本地更新 tap 不需要第七项。准备好 Apple 凭据后，打开同一设置中的 [Variables](https://github.com/chius-n/favicon-fisher/settings/variables/actions)，添加 Repository variable：
 
 ```text
 MACOS_NOTARIZE = true
@@ -96,8 +96,8 @@ MACOS_NOTARIZE = true
 可以用以下只显示名称/变量值的命令检查配置完整性：
 
 ```bash
-gh secret list --repo chius-me/favicon-fisher
-gh variable list --repo chius-me/favicon-fisher
+gh secret list --repo chius-n/favicon-fisher
+gh variable list --repo chius-n/favicon-fisher
 ```
 
 完整流程和失败重试见 [macOS 发布文档](macos.md#public-release)。

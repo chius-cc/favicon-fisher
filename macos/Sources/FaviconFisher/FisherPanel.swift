@@ -154,7 +154,7 @@ struct FisherSettings: View {
             Text("仅在使用可信的本机 TUN 代理、且公网网址被拦截时开启。允许代理映射地址，仍阻止其他内网地址。") .font(.caption).foregroundStyle(.secondary)
             Text("本机直接抓取；不后台监听剪贴板。")
             Text("SVG 仅保存原文件；GIF 转换使用首帧。") .font(.caption).foregroundStyle(.secondary)
-            Link("版本与更新", destination: URL(string: "https://github.com/chius-me/favicon-fisher/releases")!)
+            Link("版本与更新", destination: URL(string: "https://github.com/chius-n/favicon-fisher/releases")!)
             Text("Favicon Fisher \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "dev")") .font(.caption).foregroundStyle(.secondary)
         }.padding(24).frame(width: 420)
             .onAppear { loginEnabled = SMAppService.mainApp.status == .enabled }

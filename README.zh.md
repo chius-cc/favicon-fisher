@@ -9,12 +9,12 @@
 发现并下载任意网站的最佳 favicon —— 支持 macOS 菜单栏、CLI、本地 Web UI 与 Cloudflare Worker。
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/chius-me/favicon-fisher?color=2ea44f)](https://github.com/chius-me/favicon-fisher/releases/latest)
-[![CI](https://github.com/chius-me/favicon-fisher/actions/workflows/ci.yml/badge.svg)](https://github.com/chius-me/favicon-fisher/actions)
-[![Docker](https://github.com/chius-me/favicon-fisher/actions/workflows/docker.yml/badge.svg)](https://github.com/chius-me/favicon-fisher/actions)
+[![Release](https://img.shields.io/github/v/release/chius-n/favicon-fisher?color=2ea44f)](https://github.com/chius-n/favicon-fisher/releases/latest)
+[![CI](https://github.com/chius-n/favicon-fisher/actions/workflows/ci.yml/badge.svg)](https://github.com/chius-n/favicon-fisher/actions)
+[![Docker](https://github.com/chius-n/favicon-fisher/actions/workflows/docker.yml/badge.svg)](https://github.com/chius-n/favicon-fisher/actions)
 ![Language Go](https://img.shields.io/badge/Language-Go-00ADD8.svg?logo=go&logoColor=white)
 
-[Worker 演示](https://icon.chius.dev) · [Homebrew Tap](https://github.com/chius-me/homebrew-tap) · [版本发布](https://github.com/chius-me/favicon-fisher/releases)
+[Worker 演示](https://icon.chius.dev) · [Homebrew Tap](https://github.com/chius-n/homebrew-tap) · [版本发布](https://github.com/chius-n/favicon-fisher/releases)
 
 </div>
 
@@ -40,7 +40,7 @@
 需要 macOS 14+：
 
 ```bash
-brew install --cask chius-me/tap/favicon-fisher
+brew install --cask chius-n/tap/favicon-fisher
 open "/Applications/Favicon Fisher.app"
 ```
 
@@ -74,7 +74,7 @@ docker compose up --build
 # 打开 http://localhost:8080
 ```
 
-镜像：`ghcr.io/chius-me/favicon-fisher:latest`（亦有 `:vX.Y.Z`）。
+镜像：`ghcr.io/chius-n/favicon-fisher:latest`（亦有 `:vX.Y.Z`）。
 
 ### Cloudflare Worker
 

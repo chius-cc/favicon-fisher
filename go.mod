@@ -1,4 +1,4 @@
-module github.com/chius-me/favicon-fisher
+module github.com/chius-n/favicon-fisher
 
 go 1.26.9
 

@@ -225,7 +225,7 @@ scripts/package-macos.sh         # 构建、打包、签名、公证
 .github/workflows/release.yml   # 接入 macOS 发布 job
 ```
 
-Cask 使用已有的 `chius-me/homebrew-tap` 仓库（已核验：默认分支 main，包含 Casks 目录）。应用 bundle ID 为 `dev.chius.favicon-fisher`。
+Cask 使用已有的 `chius-n/homebrew-tap` 仓库（已核验：默认分支 main，包含 Casks 目录）。应用 bundle ID 为 `dev.chius.favicon-fisher`。
 
 ## 8. 签名、安装、升级与 Cask
 
@@ -244,7 +244,7 @@ Cask 使用已有的 `chius-me/homebrew-tap` 仓库（已核验：默认分支 m
 完整用户安装目标如下；这些命令需应用和 tap 发布后才可使用：
 
 ```bash
-brew tap chius-me/tap
+brew tap chius-n/tap
 brew install --cask favicon-fisher
 brew upgrade --cask favicon-fisher
 ```

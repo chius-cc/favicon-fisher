@@ -10,9 +10,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/chius-me/favicon-fisher/internal/convert"
-	"github.com/chius-me/favicon-fisher/internal/fetcher"
-	"github.com/chius-me/favicon-fisher/internal/security"
+	"github.com/chius-n/favicon-fisher/internal/convert"
+	"github.com/chius-n/favicon-fisher/internal/fetcher"
+	"github.com/chius-n/favicon-fisher/internal/security"
 )
 
 type Handler struct {

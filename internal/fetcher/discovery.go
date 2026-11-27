@@ -11,7 +11,7 @@ import (
 
 	"golang.org/x/net/html"
 
-	"github.com/chius-me/favicon-fisher/internal/security"
+	"github.com/chius-n/favicon-fisher/internal/security"
 )
 
 func NormalizeInputURL(raw string) (string, error) {

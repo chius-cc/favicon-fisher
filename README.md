@@ -9,12 +9,12 @@
 Find the best favicon for any website — macOS menu bar, CLI, local Web UI, or Cloudflare Worker.
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/chius-me/favicon-fisher?color=2ea44f)](https://github.com/chius-me/favicon-fisher/releases/latest)
-[![CI](https://github.com/chius-me/favicon-fisher/actions/workflows/ci.yml/badge.svg)](https://github.com/chius-me/favicon-fisher/actions)
-[![Docker](https://github.com/chius-me/favicon-fisher/actions/workflows/docker.yml/badge.svg)](https://github.com/chius-me/favicon-fisher/actions)
+[![Release](https://img.shields.io/github/v/release/chius-n/favicon-fisher?color=2ea44f)](https://github.com/chius-n/favicon-fisher/releases/latest)
+[![CI](https://github.com/chius-n/favicon-fisher/actions/workflows/ci.yml/badge.svg)](https://github.com/chius-n/favicon-fisher/actions)
+[![Docker](https://github.com/chius-n/favicon-fisher/actions/workflows/docker.yml/badge.svg)](https://github.com/chius-n/favicon-fisher/actions)
 ![Language Go](https://img.shields.io/badge/Language-Go-00ADD8.svg?logo=go&logoColor=white)
 
-[Worker Demo](https://icon.chius.dev) · [Homebrew Tap](https://github.com/chius-me/homebrew-tap) · [Releases](https://github.com/chius-me/favicon-fisher/releases)
+[Worker Demo](https://icon.chius.dev) · [Homebrew Tap](https://github.com/chius-n/homebrew-tap) · [Releases](https://github.com/chius-n/favicon-fisher/releases)
 
 </div>
 
@@ -40,7 +40,7 @@ It looks at common sources: `<link rel="icon">`, apple-touch icons, mask icons, 
 Requires macOS 14+:
 
 ```bash
-brew install --cask chius-me/tap/favicon-fisher
+brew install --cask chius-n/tap/favicon-fisher
 open "/Applications/Favicon Fisher.app"
 ```
 
@@ -74,7 +74,7 @@ docker compose up --build
 # open http://localhost:8080
 ```
 
-Published images: `ghcr.io/chius-me/favicon-fisher:latest` (also `:vX.Y.Z`).
+Published images: `ghcr.io/chius-n/favicon-fisher:latest` (also `:vX.Y.Z`).
 
 ### Cloudflare Worker
 

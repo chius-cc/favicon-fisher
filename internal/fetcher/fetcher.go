@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/chius-me/favicon-fisher/internal/security"
+	"github.com/chius-n/favicon-fisher/internal/security"
 )
 
 type Fetcher struct {

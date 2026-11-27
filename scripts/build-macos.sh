@@ -20,7 +20,7 @@ for arch in ${FVF_ARCHS:-arm64 x86_64}; do
     -c release --triple "$arch-apple-macosx14.0" --show-bin-path)"
   app_slices+=("$bindir/FaviconFisher")
   (cd "$ROOT" && CGO_ENABLED=0 GOOS=darwin GOARCH="$goarch" go build -trimpath \
-    -ldflags="-s -w -X github.com/chius-me/favicon-fisher/internal/engine.Version=$VERSION" \
+    -ldflags="-s -w -X github.com/chius-n/favicon-fisher/internal/engine.Version=$VERSION" \
     -o "$BUILD/fvf-engine-$arch" ./cmd/fvf-engine)
   engine_slices+=("$BUILD/fvf-engine-$arch")
 done
