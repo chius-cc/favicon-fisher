@@ -9,7 +9,7 @@ case "$MODE" in local|pr) ;; *) echo "Unknown update mode" >&2; exit 1 ;; esac
 [[ "$TAG" =~ ^v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$ ]] || exit 1
 VERSION="${TAG#v}"
 BRANCH="codex/favicon-fisher-$VERSION"
-REPO="chius-n/homebrew-tap"
+REPO="chius-cc/homebrew-tap"
 CASK="$(cd "$(dirname "$CASK")" && pwd)/$(basename "$CASK")"
 cd "$TAP"
 [[ "$(git branch --show-current)" == main && -z "$(git status --porcelain)" ]] || { echo "Use a clean checkout of tap main" >&2; exit 1; }
@@ -62,14 +62,14 @@ if [[ -z "$PR" ]]; then
   cat > "$BODY" <<EOF
 Add Favicon Fisher $VERSION, a native macOS menu bar app for discovering and saving website icons.
 
-The Universal DMG is published at https://github.com/chius-n/favicon-fisher/releases/tag/$TAG.
+The Universal DMG is published at https://github.com/chius-cc/favicon-fisher/releases/tag/$TAG.
 Its SHA-256 matches the release manifest. Homebrew style, online audit, installation, and installed-app signature/architecture checks passed on the macOS runner. Free builds disclose their ad-hoc signing and first-launch instructions in the Cask caveats; notarized builds additionally validate Apple's ticket.
 
 Before merging, verify menu-bar launch and an icon export on a Mac. To reproduce the installation checks:
 
 \`\`\`bash
-brew audit --cask --strict --online chius-n/tap/favicon-fisher
-brew install --cask chius-n/tap/favicon-fisher
+brew audit --cask --strict --online chius-cc/tap/favicon-fisher
+brew install --cask chius-cc/tap/favicon-fisher
 \`\`\`
 
 Run these against this PR's branch in the local tap checkout. Confirm main does not already contain a newer version before merging.

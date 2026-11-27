@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/chius-n/favicon-fisher/internal/convert"
-	"github.com/chius-n/favicon-fisher/internal/security"
+	"github.com/chius-cc/favicon-fisher/internal/convert"
+	"github.com/chius-cc/favicon-fisher/internal/security"
 )
 
 // ReadIcon is shared by downloads and the desktop engine. It never trusts MIME or suffix.

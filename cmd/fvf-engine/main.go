@@ -9,8 +9,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/chius-n/favicon-fisher/internal/engine"
-	"github.com/chius-n/favicon-fisher/internal/security"
+	"github.com/chius-cc/favicon-fisher/internal/engine"
+	"github.com/chius-cc/favicon-fisher/internal/security"
 )
 
 func main() {

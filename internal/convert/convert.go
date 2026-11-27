@@ -16,7 +16,7 @@ import (
 	_ "image/jpeg"
 	_ "image/png"
 
-	"github.com/chius-n/favicon-fisher/internal/security"
+	"github.com/chius-cc/favicon-fisher/internal/security"
 )
 
 type Result struct {

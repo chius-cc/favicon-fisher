@@ -3,7 +3,7 @@ package web
 import (
 	"net/http"
 
-	"github.com/chius-n/favicon-fisher/internal/security"
+	"github.com/chius-cc/favicon-fisher/internal/security"
 )
 
 // NewMux wires API routes and static assets with security middleware.

@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/chius-n/favicon-fisher/internal/security"
+	"github.com/chius-cc/favicon-fisher/internal/security"
 )
 
 func testHandler(origin *httptest.Server) *Handler {

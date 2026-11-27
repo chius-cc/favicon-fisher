@@ -6,8 +6,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/chius-n/favicon-fisher/internal/security"
-	"github.com/chius-n/favicon-fisher/internal/web"
+	"github.com/chius-cc/favicon-fisher/internal/security"
+	"github.com/chius-cc/favicon-fisher/internal/web"
 )
 
 func main() {

@@ -13,7 +13,7 @@ import (
 )
 
 // DefaultUserAgent is sent on all outbound HTTP requests.
-const DefaultUserAgent = "FaviconFisher/1.0 (+https://github.com/chius-n/favicon-fisher)"
+const DefaultUserAgent = "FaviconFisher/1.0 (+https://github.com/chius-cc/favicon-fisher)"
 
 // Policy controls outbound fetch restrictions.
 type Policy struct {

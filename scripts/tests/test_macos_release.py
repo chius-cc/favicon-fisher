@@ -43,7 +43,7 @@ elif args[:2] == ["release", "download"]:
 elif args[:2] == ["pr", "list"]:
     print(os.environ.get("TEST_EXISTING_PR", ""))
 elif args[:2] == ["pr", "create"]:
-    print("https://github.com/chius-n/homebrew-tap/pull/123")
+    print("https://github.com/chius-cc/homebrew-tap/pull/123")
 else:
     sys.exit("unexpected gh call")
 ''')
@@ -172,7 +172,7 @@ sys.exit(int(os.environ.get("TEST_DMG_STATUS", "0")))
         first = self.git("rev-parse", "HEAD", cwd=checkout)
         second_checkout = self.root / "retry"
         self.git("clone", self.root / "tap.git", second_checkout)
-        self.env["TEST_EXISTING_PR"] = "https://github.com/chius-n/homebrew-tap/pull/123"
+        self.env["TEST_EXISTING_PR"] = "https://github.com/chius-cc/homebrew-tap/pull/123"
         self.update(second_checkout)
         self.assertEqual(first, self.git("rev-parse", "HEAD", cwd=second_checkout))
         calls = [json.loads(line) for line in self.log.read_text().splitlines()]

@@ -13,9 +13,9 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/chius-n/favicon-fisher/internal/convert"
-	"github.com/chius-n/favicon-fisher/internal/fetcher"
-	"github.com/chius-n/favicon-fisher/internal/security"
+	"github.com/chius-cc/favicon-fisher/internal/convert"
+	"github.com/chius-cc/favicon-fisher/internal/fetcher"
+	"github.com/chius-cc/favicon-fisher/internal/security"
 )
 
 const ProtocolVersion = 1

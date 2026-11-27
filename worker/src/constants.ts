@@ -1,4 +1,4 @@
-export const USER_AGENT = 'FaviconFisher/1.0 (+https://github.com/chius-n/favicon-fisher)';
+export const USER_AGENT = 'FaviconFisher/1.0 (+https://github.com/chius-cc/favicon-fisher)';
 export const MAX_HTML = 5 * 1024 * 1024;
 export const MAX_ICON = 5 * 1024 * 1024;
 export const MAX_MANIFEST = 1 * 1024 * 1024;

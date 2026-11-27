@@ -14,7 +14,7 @@ Docker:
 docker compose up --build
 ```
 
-Image: `ghcr.io/chius-n/favicon-fisher:latest` (also version tags).
+Image: `ghcr.io/chius-cc/favicon-fisher:latest` (also version tags).
 
 ## Environment
 

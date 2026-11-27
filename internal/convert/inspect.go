@@ -9,7 +9,7 @@ import (
 	"io"
 	"strings"
 
-	"github.com/chius-n/favicon-fisher/internal/security"
+	"github.com/chius-cc/favicon-fisher/internal/security"
 )
 
 type Info struct {

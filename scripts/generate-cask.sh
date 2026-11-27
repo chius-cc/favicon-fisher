@@ -14,10 +14,10 @@ cask "favicon-fisher" do
   version "$VERSION"
   sha256 "$SHA"
 
-  url "https://github.com/chius-n/favicon-fisher/releases/download/v#{version}/Favicon-Fisher-#{version}-universal.dmg"
+  url "https://github.com/chius-cc/favicon-fisher/releases/download/v#{version}/Favicon-Fisher-#{version}-universal.dmg"
   name "Favicon Fisher"
   desc "Discover and save website icons from the menu bar"
-  homepage "https://github.com/chius-n/favicon-fisher"
+  homepage "https://github.com/chius-cc/favicon-fisher"
 
   depends_on macos: :sonoma
 

@@ -66,7 +66,7 @@ The result envelope contains `protocol_version`, `id`, `ok`, and either `result`
 
 ## Public release
 
-The default release is free: a Universal app with ad-hoc signing, distributed as a DMG through GitHub Releases and [chius-n/homebrew-tap](https://github.com/chius-n/homebrew-tap). No Apple membership, Apple credentials, or extra GitHub token is required for local tap updates.
+The default release is free: a Universal app with ad-hoc signing, distributed as a DMG through GitHub Releases and [chius-cc/homebrew-tap](https://github.com/chius-cc/homebrew-tap). No Apple membership, Apple credentials, or extra GitHub token is required for local tap updates.
 
 The app is **not notarized by Apple**. Homebrew retains its normal quarantine behavior. If macOS blocks the first launch, review the source/download provenance and use **System Settings → Privacy & Security → Open Anyway** for this app. Neither the Cask nor scripts disable Gatekeeper or remove quarantine. See [Apple's instructions](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac).
 
@@ -100,18 +100,18 @@ Preparation downloads only a published stable release, verifies the DMG checksum
 After the Cask is pushed:
 
 ```bash
-brew tap chius-n/tap
+brew tap chius-cc/tap
 brew update
-brew style --cask chius-n/tap/favicon-fisher
-brew audit --cask --strict --online chius-n/tap/favicon-fisher
-brew install --cask chius-n/tap/favicon-fisher
+brew style --cask chius-cc/tap/favicon-fisher
+brew audit --cask --strict --online chius-cc/tap/favicon-fisher
+brew install --cask chius-cc/tap/favicon-fisher
 open "/Applications/Favicon Fisher.app"
 ```
 
 The app appears in the menu bar, without a Dock icon. If the first launch is blocked, follow the per-app Privacy & Security instructions above. This custom tap's free build does not claim to satisfy the official `homebrew/cask` repository's signing/notarization policy.
 
 ```bash
-brew upgrade --cask chius-n/tap/favicon-fisher
+brew upgrade --cask chius-cc/tap/favicon-fisher
 brew uninstall --cask favicon-fisher
 # Optional: also remove app cache/preferences/history.
 brew uninstall --cask --zap favicon-fisher
@@ -136,10 +136,10 @@ For a notarized asset, pass `notarized` as the third argument to `prepare-homebr
 
 ### Optional: automatic cross-repository tap PR
 
-Local Git updates are the default. For CI to open tap PRs instead, configure `HOMEBREW_TAP_TOKEN` with Contents and Pull requests write access limited to `chius-n/homebrew-tap`, and set `HOMEBREW_TAP_AUTOMATION=true`. The optional workflow runs style, online audit, temporary installation and signature/architecture checks before opening/reusing a version PR. It checks notarization only when explicitly enabled and never auto-merges. Retry an already-published release with:
+Local Git updates are the default. For CI to open tap PRs instead, configure `HOMEBREW_TAP_TOKEN` with Contents and Pull requests write access limited to `chius-cc/homebrew-tap`, and set `HOMEBREW_TAP_AUTOMATION=true`. The optional workflow runs style, online audit, temporary installation and signature/architecture checks before opening/reusing a version PR. It checks notarization only when explicitly enabled and never auto-merges. Retry an already-published release with:
 
 ```bash
-gh workflow run update-homebrew.yml --repo chius-n/favicon-fisher -f tag=v1.6.0
+gh workflow run update-homebrew.yml --repo chius-cc/favicon-fisher -f tag=v1.6.0
 # Add -f notarized=true only for a notarized release.
 ```
 

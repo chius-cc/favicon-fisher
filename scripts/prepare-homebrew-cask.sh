@@ -8,7 +8,7 @@ OUTPUT="${2:?Output directory required}"
 MODE="${3:-ad-hoc}"
 case "$MODE" in ad-hoc|notarized) ;; *) echo "Unknown signing mode" >&2; exit 1 ;; esac
 [[ "$TAG" =~ ^v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$ ]] || { echo "A stable vMAJOR.MINOR.PATCH tag is required" >&2; exit 1; }
-REPO="chius-n/favicon-fisher"
+REPO="chius-cc/favicon-fisher"
 WORK="$(mktemp -d "${TMPDIR:-/tmp}/fvf-cask.XXXXXX")"
 trap 'rm -rf "$WORK"' EXIT
 gh release view "$TAG" --repo "$REPO" --json tagName,isDraft,isPrerelease > "$WORK/release.json"
